@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Invoice xmlns:cac="urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2"
+    xmlns:cbc="urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2"
+    xmlns="urn:oasis:names:specification:ubl:schema:xsd:Invoice-2">
+    <cbc:CustomizationID>urn:cen.eu:en16931:2017#compliant#urn:fdc:peppol.eu:2017:poacc:billing:3.0</cbc:CustomizationID>
+    <cbc:ProfileID>urn:fdc:peppol.eu:2017:poacc:billing:01:1.0</cbc:ProfileID>
+    <cbc:ID>DEMO-V3-001</cbc:ID>
+    <cbc:IssueDate>2017-11-13</cbc:IssueDate>
+    <cbc:DueDate>2017-12-01</cbc:DueDate>
+    <cbc:InvoiceTypeCode>380</cbc:InvoiceTypeCode>
+    <cbc:DocumentCurrencyCode>EUR</cbc:DocumentCurrencyCode>
+    <cbc:AccountingCost>4025:123:4343</cbc:AccountingCost>
+    <cbc:BuyerReference>0150abc</cbc:BuyerReference>
+    <cac:AdditionalDocumentReference>
+        <cbc:ID>DELIVERY-ACCEPTANCE</cbc:ID>
+        <cbc:DocumentDescription>Delivery acceptance note</cbc:DocumentDescription>
+        <cac:Attachment>
+            <cbc:EmbeddedDocumentBinaryObject mimeCode="application/pdf" filename="supporting-document.pdf">JVBERi0xLjMKJf////8KOCAwIG9iago8PAovVHlwZSAvRXh0R1N0YXRlCi9jYSAxCi9DQSAxCj4+CmVuZG9iago3IDAgb2JqCjw8Ci9UeXBlIC9QYWdlCi9QYXJlbnQgMSAwIFIKL01lZGlhQm94IFswIDAgNTk1LjI4IDg0MS44OV0KL0NvbnRlbnRzIDUgMCBSCi9SZXNvdXJjZXMgNiAwIFIKL1VzZXJVbml0IDEKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL1Byb2NTZXQgWy9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUldCi9FeHRHU3RhdGUgPDwKL0dzMSA4IDAgUgo+PgovRm9udCA8PAovRjEgOSAwIFIKPj4KL0NvbG9yU3BhY2UgPDwKPj4KPj4KZW5kb2JqCjUgMCBvYmoKPDwKL0xlbmd0aCA0MDAKL0ZpbHRlciAvRmxhdGVEZWNvZGUKPj4Kc3RyZWFtCnicvZRBSwMxEIXv+RX5A00zySSTgPRQ1II3ZW/iQddWPChIwd/vvO1uqSA57Up5FJLs5ts3b4as198Kf4XJlWr7D7PeHcm+Hc36ev/93u8fdlvbHw0OenvsP83BfJk/H9x24zpZ9lZKcOwlSbGdvvSWbCDbHczjlfeeVEEVVaxKG5tdZMkpW+xjL2/sqjgp1ecwLIqqbKx/st2duenM/SyoRHpJauNW1fMooL2o+nH99WJ9froQg4sUPIU2ISj2I1WYnQLlTMERS6E43a5I0+2H0/eT36idTqiooRdlrC6IRObz2rKe1TwiNJk1ggSBW2NIPH+yYnScQ6nUJKGkyiBQacYHFRXStUDeRVyKQr62qVAfdBxqpakiZB71QsLQsthfIO+hupqzVGnTgQhkoIKQfQyMwI7VyHFiTKx6knBiAd7qXcZ97bQROgQE6hq4YeS5E0A5P5lOU5cyc4ptMpAM7i1DkZPLIXpu13OYpPBhmqrwSev6Dz6xJq7EVGNpEw6T9ZS8oR+g+ovmBzNmlbwKZW5kc3RyZWFtCmVuZG9iagoxMSAwIG9iagoocGRmbWFrZSkKZW5kb2JqCjEyIDAgb2JqCihwZGZtYWtlKQplbmRvYmoKMTMgMCBvYmoKKEQ6MjAyNjExMzAwNDQ3MjZaKQplbmRvYmoKMTQgMCBvYmoKKERlbGl2ZXJ5IGFjY2VwdGFuY2Ugbm90ZSkKZW5kb2JqCjEwIDAgb2JqCjw8Ci9Qcm9kdWNlciAxMSAwIFIKL0NyZWF0b3IgMTIgMCBSCi9DcmVhdGlvbkRhdGUgMTMgMCBSCi9UaXRsZSAxNCAwIFIKPj4KZW5kb2JqCjE1IDAgb2JqCjw8Ci9MZW5ndGggNjMxMAovRmlsdGVyIC9GbGF0ZURlY29kZQo+PgpzdHJlYW0KeJyNWAlUW9eZvve9pwUkdoTAAt6TXyRsZHYQm8FiE7tZhSVWiU1gVgtsSGLXeHfkNXFsx2lwmowzqeOkfYoTG0iT2idtajcn3aeZdiaZzvQ057STttN22jl1DJr/vicwWdpT6b2ne/9773//+/3r07Rn9wAKQnOIRuFDA65+JH2egds8BIRA/0dwPzQ60bfa/wvc5WOu2UmpiwvgwfXtmeYC/XZ4rEx6BgLjlB3u77lHHx6U+jIjQmF7h8amZ6V+9PPwODw46R6T+hoyfhRhaNJM3LmfP3u1J2zrn5FOKY5+638iUsnvR/axS/c2LP9LUIZyCrpBiJI2R0gxuqIGQs29DSs1MBoQeu2jhzsTTaI30Q/R/+EE3IRPwffPVCF1hvom9Vd6G32Yvk7/kolhepkp5mkZlm2XuWUHZf8pj5NPyl9UhCl6FW+J0unRVaRBe5AC9g5HaehpOOdHYbsBTSyHY8gEFE1upgBFI+T/ePVecfr/DHQNtP8buLyJbqF5+C6hi/BNEntH0TfQNaA8jX6MrqNL+Bfogti7ilXoIPoa+go6ic6jRdhfi84B/VF0Aj2HPhTp8+hGgMsV4PM88LmBvgmrD6LTMPN59CrwfBxdQq8A57fwXbws8q5ET8EKif8l9CxwFtABdAT4Pgnt12GGFjWiPjSL9qFDQD0L858HSX6CPsRG2P8xkGMevYBeY06hcIv/S9n7bHuL/eyjhX72kSI/+3ChhZ3d6mdnthaxe3IU7O4CPztd4Gan8htYT76f3WX2s5N577ETeX52PLebHct9jx3N9bMjuSnsztxYdjjbzw5l+ll35nvsYJafHcjws/3pfrYv/Rrbm+5mXal+1pk6x/ak+dnutHNsV4qf7dziZztMfrY9+T3Wkexn7ckh7I7NfrZtk5+1JT3EtialsC2GbrbZ4GebDNfYRqOfbTDOsdsf8rP1vImt46+xtbyfreHb2GroV230s5Wcn7VyHrZC72fL9R62jPWzpYnn2JJEP2tJ8LPb4v1sUeE5y2/YrYXZbEFOKJtv9rB55gY217yRNeecY7MyLWxGuodNS61hTckWNimOYY2GTawhSxfX+dCGSJaXbYjr3BjnZ/VcEcvlxcZ0srEpbKLWzybE+Nn4GAWry4qL74jNjonv2EBaWtLSxBXH/HN7VEakLSIj3BbpCHeEZKttsmzGpnYwDpbpYagwZj/ze4YO6w61qbKDbYpsuQ1nIFuoI9ghd+yX4zR5g3xCTm+T98j3y2nkSEM4DU2g3yM6KFtpo7Mpm9JBOViqh6LCqP3U7ymatlhkeAGfFVpNtQsKf3OtENTYIeDjgqGFPC1N7YL8uIBs7R12H8anHUdOnUIJpbXC2Rb7qzSCpsNHUWVNdh9Dn3ZMTSMTMplM5HdqejfpkK5EIC3pidd9CQGeWByChjgcWPWZ5mrrc0NST/x8es7qJxbJEURGehP4LA2+rkJhKAq8AZVo9DlZEXyEHu4oaGPM4wichemg5T06M/Uts3Z5D+Vd/noB1SQ+ZILZfK9RJoj3UbNZ1nnvpGxauiGCXEWI+Q7ssQElIp0lhMI4ITQsLJHyJCg9IFlmRBb5pme49Ln6TLM5Jyc7leL1OfrMREqjiQ6lMIhBZa38gMKpz/xgeOv0i6MrC7jqzMfXOjtf+dPKs7fnD/32Wce+t49ZL/dcX7684/Lyqz2SLBDLuvwf039itgOMrCXcHYXlUZGRKE6l8DyEVLB5Juyen5bV05WeUbExlYKti6kscV/YPwfE2BhKZEgEojlXG0pR23fdPGTdfvSljumro9n3/5WaYLLGe7btrEs2tczU9R7PmuRH56PrT97yJB/+/tmaxjO3PS0XQ6uO23OGLvQm1x8bLGgsc+Q4t4JkkItwG0RTGqlfp5GHCiZYpGeUwGFx25Ic3QPtQNiF2IbwsOxbMC8Mhd9UhNDywNzvZUqz6WxzVmaMJlrObzTCytBcc05+fo45lyn45B2mALMpxcUppqIiwgsyBP0GRG0GsorWokJyJQ6Se2gl4QdQRObnp2cMgKJ5Gmt5jH+KN7258ujef8MZmr0rsy/S5wjD+0PPAwcKnQKGTwGyDIpBcZYQeVCQLFrhWZPOlAl6lQTMMiiMRoKkQiHCG4Oti6/hHVi7eYOltzxJnp3UvN8enU2fvT/JFMhfltGbqvoKE3tfPlJLcl/MSi0twI5RKJbso43R0EoqVu4JU4YFpNYGpA6lAYGkpJgYUJY5F46gwPhNnPLOyvawjLqRmpjyUKzkFdvsRTFncVz6kRXPJP3dT9hNXa05auYCpvX1Zcwz9xfeLmcaCFZjYDm/gfPpUAHabNGYtiQmJRYUhCVlqDyxccGeIFmYguwPAhDg0rIiJPQisslZ5XINL501RhMRHaPV8EZjlFa0puiAfFpRXKNocbQqa7DWOly4uHXXs717XndHRd0ODeeoNxr2tm5J7Sq3HaynGxTF7lP28Rc6yudem1ikUiw92enbUwo8XbmNzz28ojQ/siWcG6FkB+MyazOzWjOqhjIcyYNdRW2Pt+844kgNeMJv4TxJgKI6IS4OlMWAHYhekJlmykwDcxoggmWFgtmv+UJMjJZf5wdUcelklUyQzdyaeuT1mcLCmdcf2f/WGBBKJmpsU2UJ8WVTh809Rc4XBtouvD2WPPb2hTa3b7JstKRs12OVyZXeyTJi8SdXnAwr2s4GqC7iLKH6GIXHpFKJ5hMqmY8pYN5ZmMQAIlFSTjFNnFMhBghiTxHEMYspbF16ifp13sgzA+7L4yVqdenYM4ODl0dzlzZWjtdZ3VUpquiq2Y7ascqN9M57f5H9fPljzZ67TzaXH7zhmZx961hlwxPvPq5pOjO2Lb3JnbuybH20dtv4GWIDQf6PqR2yEpBYg6IsQcERKg9DgYwAGSAG8kGYiMoCBROV5mrlxAWNOVTz8s13FjeaWW1WCI6pzCz3lDEFp09jxSfv5uZFBtEXFSHm/aOEP/gQ/QsRBx2x7UhKqwLuEJ0CPiTFRREFOkk6vAY6oolBXLQufn1jPbZMP9fbONeRvpTptFbsakqhW+6/whSsqOmJN0/Wm7rPjywXUt+xudMKBg+RPTv9HzM5sKcGYmL4zXg4UpJctGRyoJYHATAAeq4U/YqJPUiod5bP3djluXmgvPzA6x7PjQPli8b66fq6qbqkpPop+K03UhHa3XfPt7Scv7tbu/sOadw5qW06M74NYG3SNp6ZsFgmRHxJZvguxOlYlIB4S6RuQxCtVqtUKD4uVumJQZQkluheope36IlDRcvlCoU+ScwVBApIU3qcizVX8X9d+eVM08Vh80ohhduGvNbSUxMr/3Gbblm5fBe7ZUL/26f7X5iK18xX761t/VLFvd9RT+LlGSipKUTC47tyDYoAXDQWVbRG7gmRYw8W9SBC4wLczSTSasVoBh6uJanxuUXbV8a5EjZYk7Oh0Lblo+UbzMu7n2tRKi/KmLT2Us/p06Bdck7ruiybYAlVBQfLw0IVlIem5CQNkkAi5iLwQmJVJA0Q/nAz1vvLSbfp3OU+6q/Livn5eVkUyW7Lp+fnKc/ly8AV+Mubgb8cuIeLOVYRKlMpPWoGwQ6EucQdEMzCJL7jLNgAkxz/0Rv4A/zv31gWnlje/YLulox54ZZM+KSL+Seyxf3jy3dIKqXyCEYz/o9lwZCJiOWANyTJ4yNojzwokMOJN0RTkgsQY4kUwYqJpFftJpBHiylZcPPT7x858P58m+2Z9w8cef/LLd/MGTzX1f64Oy9v+PH27icGsml555WV+zeczhuYudJ5BdM3nc6bK8t+1H3wznGr9fidg92H7j5mtT52FyKbkWKpUOom4KD00RQiEBLHpEJXYqmbTz0FkicA/suAz/q8B8grReDX5z1M8h61H7/yw+VfnV95Dl/NOb/80QfMjwkYn6R8ACyAWw9E0nuAQzwqRMmWGF18IstAzZcQmZWWtjnEExISFCl7EFWJTkXjLSFhXzRYKT1I+Ih+xmtyRKcL+FxOViBJiLPxscOu/dvyJtu2z5QtTr579PA741kjL81cvnzixrCpYt9X+3penKtaLNtnsz1aVneim84q2VXZ6ikomqybuDHadfN47r7Rik0TpeOHSgYvj+eZ3RdddZ5thbMdHbvzyWmmIB6o4DRaiMSgVZOcBenlIeu1KkpFrxZHNB2RnQq5CzQaEZ0IQamYYlSW2as7W0/vakwumb06bDsz2ZC8pN1StsNcOljxkDa1dEdO+WDFRrruw+t/uVCW3HXhp2c+vP7Hc5bNjnM/WdmNdb3nd5ayGTtffnTlV70Xxqz67Imvg16vgXg/ky2AVatflzMerH5QIclyDNTPFldOUBGyhXtVzA+Pv3iHvCGf9f8v3gNv9SoUfJ2WUlt6xsy6+uhsYV5eIbl700pK0lItFrKqCRCYAgTyoUYMCzaGmTMyTEGe2OjoMFqM9GAhRI1EhWDKSYDEamrnV7UJlq1NpNfpT6wYzbSPrT/mHv3a3lLroRuTV341e8t6esx9tCSp5UD73td251cdfWNq4O1ne24VDBywDpysxpNZDZaCRK5h8LDNdnZk6767nub91cU7y1NrLeY4vm3kmM1xdjA3b/KFsdoRqz5vaDWHiHXkBrBtdQQVEwxl2GpBGdAhKeS/MIGc+nz+kErP+9YvzB9YtP5vQP7IIZ6kQ6GZm1UebWgggwRQMhr/NkoBK4c8mRUAieZHRtofHzDnDz/ZcXChdzFnoLq+x6Qx99Ydebm1cOJSz5l3BpeYxun8OrcZs5sq8jVR2TX9ZRaPPbPzUleKLS+talNiWtLGiMTWR3ZU7rGlDT7fXucwbLICOo+BtB+IFa8O4nowjpB7YmkaKo2AYknFBmEwKndVddBbVR6/5NtQn9L//HTDoe6sRX1+pXGPt+gebfnkHfwhNXrzaG2q8+lRamm5vLonN6bjy6AB14qN/iNgE4U2o2KIw2HpBpWnYIPCEyqHYpXUDQQksXKAbaRYmZQb8PUIvJp8tRpSG67lXqjJciSHo2u+Ov39Y3kXH89wlZ+vts9VLm8qnLjcN3hppFit2jbytNs1P1m4qK8Yre2crYxWpVQOWevGKvTwJvDBme8O8y3W8WZL6YFuunjl25q97z7RUHnsrdnOmbeOVjY/efeEpun0aNH2udo/5Lqb0reNnYHzEF3/AWxrtU4L0TNMjAoqNYUHo8BpxLqRYPgPiJ+79NJybNGuedcDiXvmdxUt6a0g8UxVtDql0g0SW/U/kqXeQ1TEPyAkSHkCst/DgSoqE+ktEZsjqdSNGz9XS4mvmX+nnjIoPu8hFUtCfBvOG78yWjfXnb2YP2RtHi9NoN7ci/PHvuLecawrfSnfXVnUbdHTfffnH5RdnWcHl9OoO7ZB4jYJRseVudrUnicHl/Opux0Dm5Oru+mTqF9mQVeZYtSF/4iegfs0/Qukp26gU/RdFIPvA+ztaIxJR13Ml9BJ6jIKYkbQKeYs6mR+h65Sd1ARcxJdld9HV2UH0AxlRkYZ1FHMftQD9xTc16h4dJa5hZqYIVinB/owegx4uZhDqEfBoBOWmktPXbxw7OiRw4cOHpjb/6V9ex995OHZmT27p6c8uyYnxsdGR3YOD7kHB/r7el3Onu6uzo52h31Hm621pamxYXt9XW1NdVWldRMbHhy0BftUwWV82UBwyhbkC1ZBU5WyBQvyMkEhEoUGEwd/nNj1tc32inKdXu/Q8XrBIjCGCnK7+r19qwMOYAGrYC2wqG3ha5va7VyF1ykOAqX1Uz1pPG9tLNASqLJWu2A1QW9dv1Lsr3WrPjNcvTrMcwJq9Hr7fYg2AN2i82GxISs74YCTOHih18TrefsAzPUpkVrf6iyDlnq1hblK4MgthKNeuPt28As40Gq3C5xz0FEFsxFlEMSrZQHl8LNS2ylwfRwnyA18b6Pdqxewk9cF+s12QAy7dF49r+ccjgX/7Xgym9cDLwqV+nh8vMlnwcdb2u2wlcAdb7W/SmGqzAl/Rz0EY/YFDgkWkQr/TjlLCZF0ONJBtRg08yqlFOfrFixImBNHGZEg9vvgFCJNmrRogXzQt0BJtHBpIyPZCEYoGGGkEcvqbAZoSok2J83eFJithJFwMrKIKIwAOhiUPoASaMYSLLMoLUEWNRVCgS4I6VWgLMG/1UEYXVfjEKzzAU84AZAX8JwvyKIDaYGTRFrCczCT0ObWaCA5mbaOEewnHdz24AS2dvt1NQL+4hNmlJJPypYKH7XdxD8w6yY7aK/Ch7ebnGDapEsbKjgwa8HSYidznTqwebDu8pQtxLo4Oz+g4x2+6GjvZAWw4X0uudFp8kpGRkyLDy8Aw6QN1X281UlmgKPAVQ2kvjbOKfQ6TdDkwq1eGOb6XGQ2ivFRtMGHGQMuRsWAlFwtBPMDpYKKL10b2Ya2SSNyMqLgSwUcI+FcwVdwscPePr4XbM7SaHfrBh0u4C1YeJfA8KU6H4NKwUNiMRyiwoe2m+A0tWB1DabGDnBLcnzO6y3nfBbG6OpzkX65HjzdGxjiy8uJm66uqOC8gsXV54QZFQ5xMvgeECt4F9cPuMJxAasWnvzl2k7WtLbbvep+vp8HTC0WrwuOreP6HDqvo0/EGNaDaChli+xBPAqEI4p4uaFvEB7gCL1OvlciEH/8LM39WcIgzFpP42vIduIvSA2/3hq+oh9mkNvVL9BgY3quH/4HJkaCGsVI8TcnAYu1SRzoVGTuDS9c7cG42IMOXF7B/enu0FrXSm4noJYq2YrAGImt2fXCTp0w6iD2Ik1xCXO9nJcL5wt48hAXV5LbKcigMdfnIuFITmwPCDVA4Oy9YL3A0Or0rlocLGOMazsJ46DgdSwhiOJW2JoykOMIc42c08E5nUAFf9HrOEEGv9ygixgXCbSN0nkaIdrDj8vbAmsRcRmdoICYP+ga4PUQn4EGYUFEn8jIgHSoxS4gndfLewUMIhqsMBnYGwW5sZr8wDVp4l0DoESyH+caENdaQVwRHcJNV8HrHTCFMohYAnAQH3rJo88L1ih0gbfJDBHeSC+X74U41QUhljH2tTkhEXDhnJUTVe0CSyYgVJOeAxhJE4PAY8X14mUUxky+LoXhAUW8JkzSZKXIFSRrtguNq1MU4gWNXSaB0ubBIDk8boZ8AuCDogh4MkM1wGsBq9KR1ZxAQc6S1COuryZLdasKk5YBRQy0JBFCJpFEUEnySpvKxUstXkEGQWkARQsMyCANK8hxHhgBtEFoaQ2IBOJKB4A2bEUyGbnEgzgDHcYAsAM/KQHCAYjmLS7wehevW/DfaoQM7ISek3c4yPZwwUZkhcjaKzEmcAEz5RdCEdhJulTkqhaPsJ4cLF5wIpCZjElHkrBfAz6AHkgVQE7ETYSOjNCGYwGvDPjdgE4Ycpj6pVXyQATnIKJC5O5rEuuLDvAGXq+AOAbHB6/ihBYTpA3xbMckVMHESXQgVomtPLKCDQUa8Pe7gPgqTB4IXIuvEijorrX4VykE/3vnkZ8gPs9HYQVEexKMwkPUEOi9fc5+KTUDyihPt5UUQwAGKBou0O0eEppa7TIdQzwLPEqYkVQKbiU+95jWxmeITwJaEpJKMuZdGyRAiosJ2uCa4nOPSfmFq7zKf2wzMAVRm0KQOEaikVH597eiJQXVSOqqoSTONVKcAKqxz+sloc3XFUo8VG2MAHokiJYPQuYHpARs9oIojWRrkAEoYhfcDQ6iCqjNoIKBcJh7WzJtFQyGgzS3IaAF5F7w+0W5pdkSCCA3wYFcgeHAask6Z0wOaFnJ7YQpVnIHPEkV8FL1Z6J+gL2k06BPD/JrzEii59c4kp4Pq6HqZXQy2NHIhQNcBSKeRhAV+t4CH1YYAxPAIsNBygKvV7Ua/0n4X0TIgsRyEjkgOn+aIOwDfYCuQ754RPlZaohIDmg5ZO2XEAPuEFwmqMpI/UJyUxAxgFTQ775vB2KOWE6sA0YkEVdcT40l2EtxDxCfEK2ITFzFbVB06cDaz1Bb7fuASpD6NskkAoZfmVFPbh2BTtyN2PiEKVDa7iPaPSiyO2jiuGGos8owVFuQKKHNQTSA2UqjGOS8UPAMuyA1QxwSX1xioZZqJvUw1Px8OIe3oq3S6w8feLOAHMAY7Ft1+Q54k1jw/zqexCsx+cELiqGy1ctx4REw5OUi4dVCOCLCGxjjRRpkcbkxMIuc4Ag4pzSPSK+mvLUtAAJ5BwvO0wWT97rVV6qnTH9vGJJTWStEqQU0xM/qCRYLqJt/GMqFMl7guE4IipDqF1B9vMPrhZTq5cn7Uxt5tYEnGcQLKD2e1AekllmbnxAPb2frCWpgAOdY8F+LJ69KD/Y9sLbvDOxLWt7VjReQ+wu3JSaHOyTDg0s8ywKCbMxLgjDGwN7eTm87vCDCYCLZPiAP6YfGk2miQOeIQP8PfufJYQplbmRzdHJlYW0KZW5kb2JqCjE2IDAgb2JqCjw8Ci9UeXBlIC9Gb250RGVzY3JpcHRvcgovRm9udE5hbWUgL0JaWlpaWitSb2JvdG8tUmVndWxhcgovRmxhZ3MgNAovRm9udEJCb3ggWy03MzcuMzA0Njg3IC0yNzAuOTk2MDk0IDExNDguOTI1NzgxIDEwNTYuMTUyMzQ0XQovSXRhbGljQW5nbGUgMAovQXNjZW50IDkyNy43MzQzNzUKL0Rlc2NlbnQgLTI0NC4xNDA2MjUKL0NhcEhlaWdodCA3MTAuOTM3NQovWEhlaWdodCA1MjguMzIwMzEzCi9TdGVtViAwCi9Gb250RmlsZTIgMTUgMCBSCj4+CmVuZG9iagoxNyAwIG9iago8PAovVHlwZSAvRm9udAovU3VidHlwZSAvQ0lERm9udFR5cGUyCi9CYXNlRm9udCAvQlpaWlpaK1JvYm90by1SZWd1bGFyCi9DSURTeXN0ZW1JbmZvIDw8Ci9SZWdpc3RyeSAoQWRvYmUpCi9PcmRlcmluZyAoSWRlbnRpdHkpCi9TdXBwbGVtZW50IDAKPj4KL0ZvbnREZXNjcmlwdG9yIDE2IDAgUgovVyBbMCBbOTA4IDY1Ni4yNSA1MzAuMjczNDM4IDI0My4xNjQwNjMgMjQzLjE2NDA2MyA0ODQuMzc1IDMzOC44NjcxODggNDczLjE0NDUzMSAyNDguMDQ2ODc1IDU0My45NDUzMTMgNTIzLjQzNzUgNTYxLjUyMzQzOCAzMjcuMTQ4NDM4IDU1Mi4yNDYwOTQgNTcwLjMxMjUgNjE2LjIxMDkzOCAzNDcuNjU2MjUgNTY4LjM1OTM3NSA4NzMuMDQ2ODc1IDY4Ny45ODgyODEgMjc2LjM2NzE4OCA2MzYuNzE4NzUgNTYyLjAxMTcxOSA1NjIuMDExNzE5IDU2Mi4wMTE3MTkgMjYzLjY3MTg3NSA1OTMuNzUgNTUwLjc4MTI1IDUxNi4xMTMyODEgNTUxLjI2OTUzMSA1NjEuNTIzNDM4IDU2My45NjQ4NDQgODc2Ljk1MzEyNV1dCi9DSURUb0dJRE1hcCAvSWRlbnRpdHkKPj4KZW5kb2JqCjE4IDAgb2JqCjw8Ci9MZW5ndGggMzAxCi9GaWx0ZXIgL0ZsYXRlRGVjb2RlCj4+CnN0cmVhbQp4nF1STWuEMBC9+yvmuD0srt8tiFC2Fw/9oLan0oMmowRqDDEe/PdNMulu2YA+5uO9GV4Sn9unVgoD8ZteWIcGRiG5xnXZNEMYcBIySlLggpkQ+T+bexU5crevBudWjgvUdQQQv9vyavQOh0e+DHjncq+aoxZygsPnufOZblPqB2eUBk5R0wDH0co99+qlnxFiTz223NaF2Y+Wde342BWC3cjGCa3EFo6r6hnqXk4Y1Sd7mnq0p4lQ8ptyIA3j/26wkFr4uoZ57qEsCBjBg4eqJEgJKOn4riUhyKhGySqIIcHooSB6SWI5Dco5AbWkFBXUkpFmRpoZDUpJs6BaeU/zwvSwfEUQluDNt/PlzwFnkbvOi/1s09o67+/cW+7MFhIvz0ItyrH89wt8xqEcCmVuZHN0cmVhbQplbmRvYmoKOSAwIG9iago8PAovVHlwZSAvRm9udAovU3VidHlwZSAvVHlwZTAKL0Jhc2VGb250IC9CWlpaWlorUm9ib3RvLVJlZ3VsYXIKL0VuY29kaW5nIC9JZGVudGl0eS1ICi9EZXNjZW5kYW50Rm9udHMgWzE3IDAgUl0KL1RvVW5pY29kZSAxOCAwIFIKPj4KZW5kb2JqCjQgMCBvYmoKPDwKPj4KZW5kb2JqCjMgMCBvYmoKPDwKL1R5cGUgL0NhdGFsb2cKL1BhZ2VzIDEgMCBSCi9OYW1lcyAyIDAgUgo+PgplbmRvYmoKMSAwIG9iago8PAovVHlwZSAvUGFnZXMKL0NvdW50IDEKL0tpZHMgWzcgMCBSXQo+PgplbmRvYmoKMiAwIG9iago8PAovRGVzdHMgPDwKICAvTmFtZXMgWwpdCj4+Cj4+CmVuZG9iagp4cmVmCjAgMTkKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDA4ODI5IDAwMDAwIG4gCjAwMDAwMDg4ODYgMDAwMDAgbiAKMDAwMDAwODc2NyAwMDAwMCBuIAowMDAwMDA4NzQ2IDAwMDAwIG4gCjAwMDAwMDAzMjIgMDAwMDAgbiAKMDAwMDAwMDE4NyAwMDAwMCBuIAowMDAwMDAwMDY1IDAwMDAwIG4gCjAwMDAwMDAwMTUgMDAwMDAgbiAKMDAwMDAwODU5OCAwMDAwMCBuIAowMDAwMDAwOTI1IDAwMDAwIG4gCjAwMDAwMDA3OTQgMDAwMDAgbiAKMDAwMDAwMDgyMCAwMDAwMCBuIAowMDAwMDAwODQ2IDAwMDAwIG4gCjAwMDAwMDA4ODIgMDAwMDAgbiAKMDAwMDAwMTAxNSAwMDAwMCBuIAowMDAwMDA3Mzk5IDAwMDAwIG4gCjAwMDAwMDc2NjcgMDAwMDAgbiAKMDAwMDAwODIyNCAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9TaXplIDE5Ci9Sb290IDMgMCBSCi9JbmZvIDEwIDAgUgovSUQgWzxiM2FlMWU4NWFhZTJlNWZkMTk2OTEzYjQ1ZGNlZWM5Yz4gPGIzYWUxZTg1YWFlMmU1ZmQxOTY5MTNiNDVkY2VlYzljPl0KPj4Kc3RhcnR4cmVmCjg5MzMKJSVFT0YK</cbc:EmbeddedDocumentBinaryObject>
+        </cac:Attachment>
+    </cac:AdditionalDocumentReference>
+    <cac:AccountingSupplierParty>
+        <cac:Party>
+            <cbc:EndpointID schemeID="0088">9999999999987</cbc:EndpointID>
+            <cac:PartyIdentification>
+                <cbc:ID>99887766</cbc:ID>
+            </cac:PartyIdentification>
+            <cac:PartyName>
+                <cbc:Name>Sample supplier</cbc:Name>
+            </cac:PartyName>
+            <cac:PostalAddress>
+                <cbc:StreetName>Main street 1</cbc:StreetName>
+                <cbc:AdditionalStreetName>Postbox 123</cbc:AdditionalStreetName>
+                <cbc:CityName>London</cbc:CityName>
+                <cbc:PostalZone>GB 123 EW</cbc:PostalZone>
+                <cac:Country>
+                    <cbc:IdentificationCode>GB</cbc:IdentificationCode>
+                </cac:Country>
+            </cac:PostalAddress>
+            <cac:PartyTaxScheme>
+                <cbc:CompanyID>GB1232434</cbc:CompanyID>
+                <cac:TaxScheme>
+                    <cbc:ID>VAT</cbc:ID>
+                </cac:TaxScheme>
+            </cac:PartyTaxScheme>
+            <cac:PartyLegalEntity>
+                <cbc:RegistrationName>Sample supplier</cbc:RegistrationName>
+                <cbc:CompanyID>GB983294</cbc:CompanyID>
+            </cac:PartyLegalEntity>
+        </cac:Party>
+    </cac:AccountingSupplierParty>
+    <cac:AccountingCustomerParty>
+        <cac:Party>
+            <cbc:EndpointID schemeID="0088">9999999999994</cbc:EndpointID>
+            <cac:PartyIdentification>
+                <cbc:ID schemeID="0088">9999999999994</cbc:ID>
+            </cac:PartyIdentification>
+            <cac:PartyName>
+                <cbc:Name>Sample buyer</cbc:Name>
+            </cac:PartyName>
+            <cac:PostalAddress>
+                <cbc:StreetName>Hovedgatan 32</cbc:StreetName>
+                <cbc:AdditionalStreetName>Po box 878</cbc:AdditionalStreetName>
+                <cbc:CityName>Stockholm</cbc:CityName>
+                <cbc:PostalZone>456 34</cbc:PostalZone>
+                <cac:Country>
+                    <cbc:IdentificationCode>SE</cbc:IdentificationCode>
+                </cac:Country>
+            </cac:PostalAddress>
+            <cac:PartyTaxScheme>
+                <cbc:CompanyID>SE4598375937</cbc:CompanyID>
+                <cac:TaxScheme>
+                    <cbc:ID>VAT</cbc:ID>
+                </cac:TaxScheme>
+            </cac:PartyTaxScheme>
+            <cac:PartyLegalEntity>
+                <cbc:RegistrationName>Sample buyer</cbc:RegistrationName>
+                <cbc:CompanyID schemeID="0183">39937423947</cbc:CompanyID>
+            </cac:PartyLegalEntity>
+            <cac:Contact>
+                <cbc:Name>Sample contact</cbc:Name>
+                <cbc:Telephone>23434234</cbc:Telephone>
+                <cbc:ElectronicMail>contact@example.com</cbc:ElectronicMail>
+            </cac:Contact>
+        </cac:Party>
+    </cac:AccountingCustomerParty>
+    <cac:Delivery>
+        <cbc:ActualDeliveryDate>2017-11-01</cbc:ActualDeliveryDate>
+        <cac:DeliveryLocation>
+            <cbc:ID schemeID="0088">9483759475923478</cbc:ID>
+            <cac:Address>
+                <cbc:StreetName>Delivery street 2</cbc:StreetName>
+                <cbc:AdditionalStreetName>Building 56</cbc:AdditionalStreetName>
+                <cbc:CityName>Stockholm</cbc:CityName>
+                <cbc:PostalZone>21234</cbc:PostalZone>
+                <cac:Country>
+                    <cbc:IdentificationCode>SE</cbc:IdentificationCode>
+                </cac:Country>
+            </cac:Address>
+        </cac:DeliveryLocation>
+        <cac:DeliveryParty>
+            <cac:PartyName>
+                <cbc:Name>Delivery party Name</cbc:Name>
+            </cac:PartyName>
+        </cac:DeliveryParty>
+    </cac:Delivery>
+    <cac:PaymentMeans>
+        <cbc:PaymentMeansCode name="Credit transfer">30</cbc:PaymentMeansCode>
+        <cbc:PaymentID>DEMO-V3-001</cbc:PaymentID>
+        <cac:PayeeFinancialAccount>
+            <cbc:ID>IBAN32423940</cbc:ID>
+            <cbc:Name>AccountName</cbc:Name>
+            <cac:FinancialInstitutionBranch>
+                <cbc:ID>BIC324098</cbc:ID>
+            </cac:FinancialInstitutionBranch>
+        </cac:PayeeFinancialAccount>
+    </cac:PaymentMeans>
+    <cac:PaymentTerms>
+        <cbc:Note>Payment within 10 days, 2% discount</cbc:Note>
+    </cac:PaymentTerms>
+        <cac:AllowanceCharge>
+            <cbc:ChargeIndicator>true</cbc:ChargeIndicator>
+            <cbc:AllowanceChargeReason>Insurance</cbc:AllowanceChargeReason>
+            <cbc:Amount currencyID="EUR">25</cbc:Amount>
+            <cac:TaxCategory>
+                <cbc:ID>S</cbc:ID>
+                <cbc:Percent>25.0</cbc:Percent>
+                <cac:TaxScheme>
+                    <cbc:ID>VAT</cbc:ID>
+                </cac:TaxScheme>
+            </cac:TaxCategory>
+        </cac:AllowanceCharge>
+    <cac:TaxTotal>
+        <cbc:TaxAmount currencyID="EUR">331.25</cbc:TaxAmount>
+        <cac:TaxSubtotal>
+            <cbc:TaxableAmount currencyID="EUR">1325</cbc:TaxableAmount>
+            <cbc:TaxAmount currencyID="EUR">331.25</cbc:TaxAmount>
+            <cac:TaxCategory>
+                <cbc:ID>S</cbc:ID>
+                <cbc:Percent>25.0</cbc:Percent>
+                <cac:TaxScheme>
+                    <cbc:ID>VAT</cbc:ID>
+                </cac:TaxScheme>
+            </cac:TaxCategory>
+        </cac:TaxSubtotal>
+    </cac:TaxTotal>
+    <cac:LegalMonetaryTotal>
+        <cbc:LineExtensionAmount currencyID="EUR">1300</cbc:LineExtensionAmount>
+        <cbc:TaxExclusiveAmount currencyID="EUR">1325</cbc:TaxExclusiveAmount>
+        <cbc:TaxInclusiveAmount currencyID="EUR">1656.25</cbc:TaxInclusiveAmount>
+        <cbc:ChargeTotalAmount currencyID="EUR">25</cbc:ChargeTotalAmount>
+        <cbc:PayableAmount currencyID="EUR">1656.25</cbc:PayableAmount>
+    </cac:LegalMonetaryTotal>
+
+<cac:InvoiceLine>
+        <cbc:ID>1</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="DAY">7</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID= "EUR">2800</cbc:LineExtensionAmount>
+        <cbc:AccountingCost>Konteringsstreng</cbc:AccountingCost>
+       <cac:OrderLineReference>
+            <cbc:LineID>123</cbc:LineID>
+        </cac:OrderLineReference>
+    <cac:Item>
+            <cbc:Description>Description of item</cbc:Description>
+            <cbc:Name>item name</cbc:Name>
+            <cac:StandardItemIdentification>
+                <cbc:ID schemeID="0088">21382183120983</cbc:ID>
+            </cac:StandardItemIdentification>
+            <cac:OriginCountry>
+                <cbc:IdentificationCode>NO</cbc:IdentificationCode>
+            </cac:OriginCountry>
+            <cac:CommodityClassification>
+                <cbc:ItemClassificationCode listID="SRV">09348023</cbc:ItemClassificationCode>
+            </cac:CommodityClassification>
+            <cac:ClassifiedTaxCategory>
+                <cbc:ID>S</cbc:ID>
+                <cbc:Percent>25.0</cbc:Percent>
+                <cac:TaxScheme>
+                    <cbc:ID>VAT</cbc:ID>
+                </cac:TaxScheme>
+            </cac:ClassifiedTaxCategory>
+        </cac:Item>
+    <cac:Price>
+        <cbc:PriceAmount currencyID="EUR">400</cbc:PriceAmount>
+    </cac:Price>
+    </cac:InvoiceLine>
+<cac:InvoiceLine>
+    <cbc:ID>2</cbc:ID>
+    <cbc:InvoicedQuantity unitCode="DAY">-3</cbc:InvoicedQuantity>
+    <cbc:LineExtensionAmount currencyID="EUR">-1500</cbc:LineExtensionAmount>
+    <cac:OrderLineReference>
+        <cbc:LineID>123</cbc:LineID>
+    </cac:OrderLineReference>
+    <cac:Item>
+        <cbc:Description>Description 2</cbc:Description>
+        <cbc:Name>item name 2</cbc:Name>
+        <cac:StandardItemIdentification>
+            <cbc:ID schemeID="0088">21382183120983</cbc:ID>
+        </cac:StandardItemIdentification>
+        <cac:OriginCountry>
+            <cbc:IdentificationCode>NO</cbc:IdentificationCode>
+        </cac:OriginCountry>
+        <cac:CommodityClassification>
+            <cbc:ItemClassificationCode listID="SRV">09348023</cbc:ItemClassificationCode>
+        </cac:CommodityClassification>
+        <cac:ClassifiedTaxCategory>
+            <cbc:ID>S</cbc:ID>
+            <cbc:Percent>25.0</cbc:Percent>
+            <cac:TaxScheme>
+                <cbc:ID>VAT</cbc:ID>
+            </cac:TaxScheme>
+        </cac:ClassifiedTaxCategory>
+    </cac:Item>
+    <cac:Price>
+        <cbc:PriceAmount currencyID="EUR">500</cbc:PriceAmount>
+    </cac:Price>
+</cac:InvoiceLine>
+</Invoice>
